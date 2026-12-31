@@ -116,11 +116,10 @@ Heroku is the only **reasonable** option at this point. All other services confl
 
 ### Fly.io
 
-- `3` shared-cpu-1x VMs with 256MB RAM full time.
-- `160GB` bandwidth per month (_Google cloud and others cap this usually and no where as generous_)
-- 10 active certificates (_in Heroku this is paid service_)
+- `$5` of usage every month, for up to `3` VMs
+- Requires debit card
 - Super easy to deploy like Heroku CLI
-- [Fly.io 'always' free services](https://fly.io/docs/about/pricing/#free-tier)
+- [Fly.io 'always' free services](https://fly.io/pricing)
 
 ### Other odd choices
 
@@ -146,8 +145,8 @@ These are odd services because they have **generous** 'always' free tier. They a
 
 - Is like Heroku. Just a lot more affordable
 - For example (_for surface level comparison_):
-  - `1GB` shared cpu is **$0.0000022/s ($5.70/mo)** (_In Heroku, `1GB` it is **$50 per month**_)
-  - 1 dedicated 2GB is **$0.0000120/s ($31.00/mo)** (_In Heroku, `2GB` it is **$100 per month**_)
+  - `1GB` shared cpu is **$8.78/mo** (_In Heroku, `1GB` it is **$50 per month**_)
+  - 1 dedicated 2GB is **$33.00/mo** (_In Heroku, `2GB` it is **$100 per month**_)
 
 ### Cloudflare workers (_in future_)
 
@@ -160,7 +159,7 @@ I have **listed** pretty much all the articles I read. So just pick whichever su
 
 ### Fly.io
 
-- [Fly App Pricing · Fly](https://fly.io/docs/about/pricing/)
+- [Fly App Pricing · Fly](https://fly.io/pricing)
 - [Build, Deploy and Run a Node Application · Fly](https://fly.io/docs/getting-started/node/)
 
 ### Cloudflare Workers
